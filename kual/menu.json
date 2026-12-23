@@ -1,0 +1,9 @@
+{
+  "items": [
+    {
+      "name": "宝宝早教游戏套件 (PW4)",
+      "priority": 1,
+      "action": "/bin/sh /mnt/us/extensions/babygame/run.sh"
+    }
+  ]
+}

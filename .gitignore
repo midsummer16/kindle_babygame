@@ -1,0 +1,16 @@
+# Portable cross-compiler & caches
+.toolchain/
+
+# Build outputs & packaged artifacts
+build/
+dist/
+
+# Compiled / temp files
+*.o
+*.a
+*.pgm
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
